@@ -1715,17 +1715,24 @@ nav a {
     border: 1px solid var(--border);
   }
 
-  @media (max-width: 640px) {
+  
+@media (max-width: 640px) {
   #page-about .about-profile-layout {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
   #page-about .about-photo {
-    width: 260px;
-    max-width: 85vw;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 42% 45%;
+    display: block;
   }
 }
+
 </style>
 
 <div class="page" id="page-about">
